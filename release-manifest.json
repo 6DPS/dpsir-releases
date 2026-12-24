@@ -1,30 +1,29 @@
 {
   "product": "DPSir 智云盘",
-  "version": "2.3.8",
-  "releasedAt": "2026-12-24T10:06:04.151Z",
+  "version": "2.3.9",
+  "releasedAt": "2026-12-24T10:13:54.533Z",
   "releaseRepo": "6DPS/dpsir-releases",
   "changelog": [
-    "全新设计现代圆角白底系统托盘右键菜单：矢量线条图标 + 柔和圆角悬停高亮 + 精细分割线 + 原生开关拨动钮，高分屏矢量锐利渲染",
-    "托盘菜单新增高频实用快捷项：显示主界面、后台驻留开关、端口常开（开机自启）开关、网页版访问、检查更新与退出，并与网页端设置实时同步"
+    "精简系统托盘右键菜单：恢复简洁 3 项（显示主界面 / 后台驻留开关 / 退出），移除多余菜单项与气泡提醒，并保留现代圆角白底卡片视觉风格"
   ],
   "artifacts": {
     "win32-x64": {
-      "path": "patches/dpsir-patch-win32-x64-v2.3.8.zip",
+      "path": "patches/dpsir-patch-win32-x64-v2.3.9.zip",
       "buildType": "bytecode",
       "nodeAbi": "137",
       "nodeVersion": "v24.15.0",
-      "size": 7793126,
-      "sha256": "53f9643a210baa22e83fb0d3a90065b8d2d6a4d17e5654488ab8497bb4a5ec84"
+      "size": 7793587,
+      "sha256": "52c9d99f414e2b2957c6a91aac6c8363cb87515695460efe5eb05234070aeba9"
     },
     "universal": {
-      "path": "patches/dpsir-patch-universal-v2.3.8.zip",
+      "path": "patches/dpsir-patch-universal-v2.3.9.zip",
       "buildType": "obfuscated",
-      "size": 7514138,
-      "sha256": "fd3bd213ed211ceae9faba368c96028a852b5dc7c0228957f6439b2051c4f8d9"
+      "size": 7514837,
+      "sha256": "2dc958e1388ebe8536e7481914ff72363fb52f05ffeed088f24474a92751589b"
     }
   },
   "installers": {
-    "windows": "DPSir-ZhiYunPan-Setup-v2.3.8.exe",
-    "macos": "DPSir-ZhiYunPan-macOS-v2.3.8.zip"
+    "windows": "DPSir-ZhiYunPan-Setup-v2.3.9.exe",
+    "macos": "DPSir-ZhiYunPan-macOS-v2.3.9.zip"
   }
 }
