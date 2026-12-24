@@ -1,29 +1,30 @@
 {
   "product": "DPSir 智云盘",
-  "version": "2.3.11",
-  "releasedAt": "2026-12-24T10:30:16.667Z",
+  "version": "2.3.12",
+  "releasedAt": "2026-12-24T12:09:37.733Z",
   "releaseRepo": "6DPS/dpsir-releases",
   "changelog": [
-    "修复系统托盘右键菜单在 Windows 11 下出现双层边框的视觉瑕疵：移除冗余内层绘制边框，改由 Win11 原生 DWM 单层圆角细边框与阴影统一渲染，画面更干净利落"
+    "修复全新电脑首次安装加固版安装包后因漏打 11 个嵌套提升依赖（如 process-nextick-args）导致 localhost:8081 无法访问的严重打包缺陷，改由 package-lock.json 全量收集全部 204 个生产依赖并内置脱离仓库树的空白全新电脑启动强校验",
+    "修复覆盖安装或切换安装目录时旧版后台守护进程（server-watchdog.js）3 秒后自动复活占住 8081 端口导致界面仍显示旧版本的问题；安装向导、停止脚本与客户端启动入口均已加固旧进程清理与版本一致性自愈"
   ],
   "artifacts": {
     "win32-x64": {
-      "path": "patches/dpsir-patch-win32-x64-v2.3.11.zip",
+      "path": "patches/dpsir-patch-win32-x64-v2.3.12.zip",
       "buildType": "bytecode",
       "nodeAbi": "137",
       "nodeVersion": "v24.15.0",
-      "size": 7793234,
-      "sha256": "a77faa27a9f6ee7db72b3535a52f2a665d7b24511888b5f88c3371d9a409199b"
+      "size": 7794380,
+      "sha256": "efb25754a74ec057dc00bec183e5ff220008434e33511cb7df98bb22819150e2"
     },
     "universal": {
-      "path": "patches/dpsir-patch-universal-v2.3.11.zip",
+      "path": "patches/dpsir-patch-universal-v2.3.12.zip",
       "buildType": "obfuscated",
-      "size": 7512347,
-      "sha256": "e2f5617a7a2a86d8cd652ca5067c22aef0b3d19a60aaa1c07a587a66f6a6afa1"
+      "size": 7516213,
+      "sha256": "1bb1200a98df38d253c1fd57b831bed09ad256e500fc5dfbc1f22ec5e8b5298b"
     }
   },
   "installers": {
-    "windows": "DPSir-ZhiYunPan-Setup-v2.3.11.exe",
-    "macos": "DPSir-ZhiYunPan-macOS-v2.3.11.zip"
+    "windows": "DPSir-ZhiYunPan-Setup-v2.3.12.exe",
+    "macos": "DPSir-ZhiYunPan-macOS-v2.3.12.zip"
   }
 }
