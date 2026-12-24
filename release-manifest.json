@@ -1,0 +1,30 @@
+{
+  "product": "DPSir 智云盘",
+  "version": "2.3.5",
+  "releasedAt": "2026-12-24T07:28:56.717Z",
+  "releaseRepo": "6DPS/dpsir-releases",
+  "changelog": [
+    "防误降密保护：学院空间顶层目录（如 01_院级机密与党政决策 等）的权限设置弹窗不再显示「恢复继承父目录」按钮，后端接口同步拦截对顶层目录清除独立规则的请求，仅在二层及以下子目录/文件存在自定义规则时才允许恢复继承上级目录",
+    "学院空间操作审计日志全面升级为全明细变更记录：每条审计记录均展示分色详情卡与精确到秒的时间戳，清晰呈现调整用户职级（原职级/职位/部门 → 新职级/职位/部门）、加入/移出学院、修改目录权限前后差异（可见/可写/可删/部门）、新建目录生效密级、上传文件名与大小、重命名/复制/移动/降密警示、回收站删/还原/清空及高密级下载等完整操作脉络"
+  ],
+  "artifacts": {
+    "win32-x64": {
+      "path": "patches/dpsir-patch-win32-x64-v2.3.5.zip",
+      "buildType": "bytecode",
+      "nodeAbi": "137",
+      "nodeVersion": "v24.15.0",
+      "size": 7673866,
+      "sha256": "77ade2fdb6137901b048946e37c4320c1821666ec5e3d812957be8bdb70cfa89"
+    },
+    "universal": {
+      "path": "patches/dpsir-patch-universal-v2.3.5.zip",
+      "buildType": "obfuscated",
+      "size": 7511613,
+      "sha256": "56efb868f77a77a5422a71effe05d07c33b49e6188b2a959126635ce65d56d0f"
+    }
+  },
+  "installers": {
+    "windows": "DPSir-ZhiYunPan-Setup-v2.3.5.exe",
+    "macos": "DPSir-ZhiYunPan-macOS-v2.3.5.zip"
+  }
+}
