@@ -1,30 +1,29 @@
 {
   "product": "DPSir 智云盘",
-  "version": "2.3.12",
-  "releasedAt": "2026-12-24T12:09:37.733Z",
+  "version": "2.3.13",
+  "releasedAt": "2026-12-24T12:20:49.925Z",
   "releaseRepo": "6DPS/dpsir-releases",
   "changelog": [
-    "修复全新电脑首次安装加固版安装包后因漏打 11 个嵌套提升依赖（如 process-nextick-args）导致 localhost:8081 无法访问的严重打包缺陷，改由 package-lock.json 全量收集全部 204 个生产依赖并内置脱离仓库树的空白全新电脑启动强校验",
-    "修复覆盖安装或切换安装目录时旧版后台守护进程（server-watchdog.js）3 秒后自动复活占住 8081 端口导致界面仍显示旧版本的问题；安装向导、停止脚本与客户端启动入口均已加固旧进程清理与版本一致性自愈"
+    "全机 OTA 防破解热更新连通性验证补丁：校验全新部署电脑与升级老电脑均可通过双仓通道平滑拉取加固补丁、完成 SHA-256 防篡改核验并无感重启"
   ],
   "artifacts": {
     "win32-x64": {
-      "path": "patches/dpsir-patch-win32-x64-v2.3.12.zip",
+      "path": "patches/dpsir-patch-win32-x64-v2.3.13.zip",
       "buildType": "bytecode",
       "nodeAbi": "137",
       "nodeVersion": "v24.15.0",
-      "size": 7794380,
-      "sha256": "efb25754a74ec057dc00bec183e5ff220008434e33511cb7df98bb22819150e2"
+      "size": 7794606,
+      "sha256": "634695ad75fc9d19f85eb356faf1d595eddc403c4640e90eb7995eff5c38f9c8"
     },
     "universal": {
-      "path": "patches/dpsir-patch-universal-v2.3.12.zip",
+      "path": "patches/dpsir-patch-universal-v2.3.13.zip",
       "buildType": "obfuscated",
-      "size": 7516213,
-      "sha256": "1bb1200a98df38d253c1fd57b831bed09ad256e500fc5dfbc1f22ec5e8b5298b"
+      "size": 7513725,
+      "sha256": "73e6b25732ef1f4e09c1a20695bb5bf0259e7668e770519386ccbc779d53bc7e"
     }
   },
   "installers": {
-    "windows": "DPSir-ZhiYunPan-Setup-v2.3.12.exe",
-    "macos": "DPSir-ZhiYunPan-macOS-v2.3.12.zip"
+    "windows": "DPSir-ZhiYunPan-Setup-v2.3.13.exe",
+    "macos": "DPSir-ZhiYunPan-macOS-v2.3.13.zip"
   }
 }
