@@ -1,29 +1,29 @@
 {
   "product": "DPSir 智云盘",
-  "version": "2.3.9",
-  "releasedAt": "2026-12-24T10:13:54.533Z",
+  "version": "2.3.10",
+  "releasedAt": "2026-12-24T10:21:06.277Z",
   "releaseRepo": "6DPS/dpsir-releases",
   "changelog": [
-    "精简系统托盘右键菜单：恢复简洁 3 项（显示主界面 / 后台驻留开关 / 退出），移除多余菜单项与气泡提醒，并保留现代圆角白底卡片视觉风格"
+    "优化系统托盘右键菜单尺寸与交互：进一步收紧为小巧紧凑比例（166×118px），并改用原生 ContextMenuStrip 宿主挂载，鼠标在菜单内操作时 Windows 11 系统托盘不再提前消失"
   ],
   "artifacts": {
     "win32-x64": {
-      "path": "patches/dpsir-patch-win32-x64-v2.3.9.zip",
+      "path": "patches/dpsir-patch-win32-x64-v2.3.10.zip",
       "buildType": "bytecode",
       "nodeAbi": "137",
       "nodeVersion": "v24.15.0",
-      "size": 7793587,
-      "sha256": "52c9d99f414e2b2957c6a91aac6c8363cb87515695460efe5eb05234070aeba9"
+      "size": 7792192,
+      "sha256": "eaa70184b0f5132ae9c992b8617b442d53fba9d2cbea5ba51d0ef2c34b7f021a"
     },
     "universal": {
-      "path": "patches/dpsir-patch-universal-v2.3.9.zip",
+      "path": "patches/dpsir-patch-universal-v2.3.10.zip",
       "buildType": "obfuscated",
-      "size": 7514837,
-      "sha256": "2dc958e1388ebe8536e7481914ff72363fb52f05ffeed088f24474a92751589b"
+      "size": 7513959,
+      "sha256": "fe34aa85ca2bb07f3f5a124d54753624c041d5b192c9d4fa45a033a964fcea53"
     }
   },
   "installers": {
-    "windows": "DPSir-ZhiYunPan-Setup-v2.3.9.exe",
-    "macos": "DPSir-ZhiYunPan-macOS-v2.3.9.zip"
+    "windows": "DPSir-ZhiYunPan-Setup-v2.3.10.exe",
+    "macos": "DPSir-ZhiYunPan-macOS-v2.3.10.zip"
   }
 }
