@@ -1,29 +1,30 @@
 {
   "product": "DPSir 智云盘",
-  "version": "2.3.17",
-  "releasedAt": "2026-12-25T09:24:58.343Z",
+  "version": "2.3.18",
+  "releasedAt": "2026-12-25T10:08:30.076Z",
   "releaseRepo": "6DPS/dpsir-releases",
   "changelog": [
-    "回退登录页背景、样式与动效至 v2.3.15 原版状态，其余全部核心功能、稳定性加固与精准错误提示修复保持完全不变"
+    "优化桌面客户端退出速度：改用原生进程树快速关闭并在确认退出后立即隐藏窗口，消除关闭卡顿，同时保留端口残留兜底清理确保稳定性不变",
+    "新增关闭确认弹窗：未开启「后台驻留」时点击窗口右上角关闭将弹出确认提示（默认选中「否」），防止误关整个客户端"
   ],
   "artifacts": {
     "win32-x64": {
-      "path": "patches/dpsir-patch-win32-x64-v2.3.17.zip",
+      "path": "patches/dpsir-patch-win32-x64-v2.3.18.zip",
       "buildType": "bytecode",
       "nodeAbi": "137",
       "nodeVersion": "v24.15.0",
-      "size": 7796717,
-      "sha256": "0d17a7d85e56f6a7e2d3edd82bfc0787ce1044e7bdbd5570b223538707ef80b8"
+      "size": 7798850,
+      "sha256": "6668beb81e038e6e404d539b7d999af97b05fb6196d1e592c245bc8514381ce4"
     },
     "universal": {
-      "path": "patches/dpsir-patch-universal-v2.3.17.zip",
+      "path": "patches/dpsir-patch-universal-v2.3.18.zip",
       "buildType": "obfuscated",
-      "size": 7514473,
-      "sha256": "218784d4dae976394f2fae77b691f05a7a50041792ad353fbe213cef3d4ba737"
+      "size": 7514278,
+      "sha256": "eddc880a660c0e652cf064defe1cc4703466e1102c8abbf175e89d39e034925d"
     }
   },
   "installers": {
-    "windows": "DPSir-ZhiYunPan-Setup-v2.3.17.exe",
-    "macos": "DPSir-ZhiYunPan-macOS-v2.3.17.zip"
+    "windows": "DPSir-ZhiYunPan-Setup-v2.3.18.exe",
+    "macos": "DPSir-ZhiYunPan-macOS-v2.3.18.zip"
   }
 }
