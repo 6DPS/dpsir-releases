@@ -1,31 +1,31 @@
 {
   "product": "DPSir 智云盘",
-  "version": "2.3.14",
-  "releasedAt": "2026-12-25T02:57:53.583Z",
+  "version": "2.3.15",
+  "releasedAt": "2026-12-25T05:12:47.693Z",
   "releaseRepo": "6DPS/dpsir-releases",
   "changelog": [
-    "全链路稳定性大加固：修复 server-watchdog 读取带 UTF-8 BOM 的 .env 时忽略配置的问题，并在 Windows OTA 补丁中同步分发根目录 stop-desktop.vbs",
-    "加固桌面客户端启停与冷启动容错：严格按语义化版本号防止误降级运行中的新版服务、同步彻底停止后台进程消除快关快开竞态、延长新电脑首次冷启动等待至 18 秒并支持首屏连接瞬断自动重试",
-    "优化新版本发布首分钟 OTA 镜像调度（优先命中已刷新最新版镜像或官方源）及登录页网络瞬断自动重试与中文友好提示；全面强化脱离仓库树的全新电脑端到端启动校验"
+    "修复全局错误提示分类越界问题：严格隔离 AI 接口与网盘业务接口错误码，彻底杜绝登录空密码/错密码、加密文件夹密码错误、频控限流（429）或大文件预览（413）被误报为“火山方舟 API Key 无效 / AI 限流”",
+    "增强登录前后端空值校验：账号或密码留空提交时即刻给出“请输入账号 / 请输入密码”精准中文提示并自动聚焦，且不计入登录失败频控次数",
+    "保持 v2.3.14 全部安装部署、后台驻留、托盘菜单与 OTA 稳定性加固能力"
   ],
   "artifacts": {
     "win32-x64": {
-      "path": "patches/dpsir-patch-win32-x64-v2.3.14.zip",
+      "path": "patches/dpsir-patch-win32-x64-v2.3.15.zip",
       "buildType": "bytecode",
       "nodeAbi": "137",
       "nodeVersion": "v24.15.0",
-      "size": 7797331,
-      "sha256": "a5a66a94df0c44887443a12432127d7ccf38e55a3b4815057adbedd61a251807"
+      "size": 7798471,
+      "sha256": "e863c3c05b8040daa697fd8195f5ea2e02a6efc9033560450b0063a0e1dcba10"
     },
     "universal": {
-      "path": "patches/dpsir-patch-universal-v2.3.14.zip",
+      "path": "patches/dpsir-patch-universal-v2.3.15.zip",
       "buildType": "obfuscated",
-      "size": 7515426,
-      "sha256": "1ec1fe75afe968c83e549ef7670b04f7d69076d220e22fa1e7d64e31eac64acb"
+      "size": 7515986,
+      "sha256": "70c476a96e049c979a6dbe5a18cc2d034ea1dee3e0a3a012be97a1a2f6e4f46a"
     }
   },
   "installers": {
-    "windows": "DPSir-ZhiYunPan-Setup-v2.3.14.exe",
-    "macos": "DPSir-ZhiYunPan-macOS-v2.3.14.zip"
+    "windows": "DPSir-ZhiYunPan-Setup-v2.3.15.exe",
+    "macos": "DPSir-ZhiYunPan-macOS-v2.3.15.zip"
   }
 }
