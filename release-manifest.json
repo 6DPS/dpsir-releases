@@ -1,31 +1,29 @@
 {
   "product": "DPSir 智云盘",
-  "version": "2.3.16",
-  "releasedAt": "2026-12-25T09:16:07.886Z",
+  "version": "2.3.17",
+  "releasedAt": "2026-12-25T09:24:58.343Z",
   "releaseRepo": "6DPS/dpsir-releases",
   "changelog": [
-    "焕新登录页明暗双模式高清 3D 玻璃云主视觉：新增 1:1 像素对称浅色极光智晶云与深色深空全息智核云，并在登录页右上角增加一键日/夜主题切换胶囊（与系统设置自动同步）",
-    "升级登录背景为克制自然的 WebGL 光学微动效（底部光纤微流动、底座核心柔和呼吸、3D 云体偶发玻璃反光与细腻微尘），支持无 WebGL 自动回退静态高清图，登录后立即停帧零性能占用",
-    "优化深色模式登录卡片为通透黑曜毛玻璃质感，保留全部原有登录、注册、找回密码与错误校验机制"
+    "回退登录页背景、样式与动效至 v2.3.15 原版状态，其余全部核心功能、稳定性加固与精准错误提示修复保持完全不变"
   ],
   "artifacts": {
     "win32-x64": {
-      "path": "patches/dpsir-patch-win32-x64-v2.3.16.zip",
+      "path": "patches/dpsir-patch-win32-x64-v2.3.17.zip",
       "buildType": "bytecode",
       "nodeAbi": "137",
       "nodeVersion": "v24.15.0",
-      "size": 8244662,
-      "sha256": "0cc610fe28513c7ef86ec90c05eb7f6ce4a4d672fc41a4ff566e87db89e934bc"
+      "size": 7796717,
+      "sha256": "0d17a7d85e56f6a7e2d3edd82bfc0787ce1044e7bdbd5570b223538707ef80b8"
     },
     "universal": {
-      "path": "patches/dpsir-patch-universal-v2.3.16.zip",
+      "path": "patches/dpsir-patch-universal-v2.3.17.zip",
       "buildType": "obfuscated",
-      "size": 7959456,
-      "sha256": "bffacf9e779e0b3250f41fed75e9cb4084154ab207e038014e38e14a7e6f25a9"
+      "size": 7514473,
+      "sha256": "218784d4dae976394f2fae77b691f05a7a50041792ad353fbe213cef3d4ba737"
     }
   },
   "installers": {
-    "windows": "DPSir-ZhiYunPan-Setup-v2.3.16.exe",
-    "macos": "DPSir-ZhiYunPan-macOS-v2.3.16.zip"
+    "windows": "DPSir-ZhiYunPan-Setup-v2.3.17.exe",
+    "macos": "DPSir-ZhiYunPan-macOS-v2.3.17.zip"
   }
 }
