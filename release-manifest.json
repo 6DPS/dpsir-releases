@@ -1,31 +1,31 @@
 {
   "product": "DPSir 智云盘",
-  "version": "2.3.23",
-  "releasedAt": "2026-12-27T05:02:23.970Z",
+  "version": "2.3.24",
+  "releasedAt": "2026-12-27T05:29:01.225Z",
   "releaseRepo": "6DPS/dpsir-releases",
   "changelog": [
-    "精准修复 AI 对话框弹出后「全库问答 / 智能体」双入口胶囊在窄屏切换时的外框与滑块对齐错位（0.00px 严丝合缝对称对齐）",
-    "按原版体验保留 AI 抽屉（全库问答 / 智能体）原有配色风格与发送按钮/气泡样式（继续保留全站苹果红关闭按钮、零抖动伸缩与丝滑按钮过渡）",
-    "完整还原侧边栏「存储空间」与「快捷分类」的原版微软雅黑字体效果、字重层次与胶囊造型"
+    "还原普通 AI 对话的用户消息气泡与发送按钮为原版青绿色系搭配；输入框无内容时发送按钮统一呈纯净中性灰，输入内容后即时点亮原版青绿渐变（智能体保留原版旗舰蓝）",
+    "修复深色模式下文件「...」悬浮操作菜单四向三角指示箭头残留纯白的细节漏洞",
+    "完成全盘安全、多租户隔离、四级权限 RBAC、配额与双端空环境启动回归校验，保障系统长期稳定运行"
   ],
   "artifacts": {
     "win32-x64": {
-      "path": "patches/dpsir-patch-win32-x64-v2.3.23.zip",
+      "path": "patches/dpsir-patch-win32-x64-v2.3.24.zip",
       "buildType": "bytecode",
       "nodeAbi": "137",
       "nodeVersion": "v24.15.0",
-      "size": 7814223,
-      "sha256": "04f77365b4980499a768c3a659a2e43234dd8facc0d9e30f92f0139790ebfe2c"
+      "size": 7815261,
+      "sha256": "28de3e22e0d6671a53fe6902be9097038f0795114e0dfaec741da18182f83d28"
     },
     "universal": {
-      "path": "patches/dpsir-patch-universal-v2.3.23.zip",
+      "path": "patches/dpsir-patch-universal-v2.3.24.zip",
       "buildType": "obfuscated",
-      "size": 7527087,
-      "sha256": "6dc6ce124ad4f85c01641abdfc41251a8a9c7d4962fdf14ef1a195841b95e055"
+      "size": 7529536,
+      "sha256": "28dcb05e2c17c7d372ac21eb0b6f4ecacb975ebae88c1ca201582232c785c30d"
     }
   },
   "installers": {
-    "windows": "DPSir-ZhiYunPan-Setup-v2.3.23.exe",
-    "macos": "DPSir-ZhiYunPan-macOS-v2.3.23.zip"
+    "windows": "DPSir-ZhiYunPan-Setup-v2.3.24.exe",
+    "macos": "DPSir-ZhiYunPan-macOS-v2.3.24.zip"
   }
 }
