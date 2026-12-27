@@ -1,31 +1,31 @@
 {
   "product": "DPSir 智云盘",
-  "version": "2.3.20",
-  "releasedAt": "2026-12-27T03:33:57.610Z",
+  "version": "2.3.21",
+  "releasedAt": "2026-12-27T03:51:53.907Z",
   "releaseRepo": "6DPS/dpsir-releases",
   "changelog": [
-    "精修纯原生 Apple iOS 浅色模式为绝对纯净中性白（彻底消除微偏紫观感），保持原系统 100% 布局不变",
-    "修复开启 AI 全库问答时按钮白字不可见、账号弹出菜单自定义圆形头像露出蓝色方角两处显示问题，并消除 AI 对话底部输入框内多余方框",
-    "恢复 AI 模式炫彩极光流光边框与蓝青渐变亮点、恢复全站经典 999px 胶囊按钮造型与完整鼠标悬停柔光互动特效"
+    "完整还原「AI模式」按钮打开与关闭的原版流光炫彩视觉特效与动效，零改动原版交互体验",
+    "恢复进入「我的星标」及「回收站」等目录后侧边栏高亮状态的常驻停留特效（退出目录自动恢复）",
+    "全局统一中英文字重层级（消除按钮、导航与文件列表间粗细不一的反差感），并将 AI 底部思考/联网/模型/权限切换胶囊与上拉面板升级为纯生 iOS 丝滑弹簧微交互"
   ],
   "artifacts": {
     "win32-x64": {
-      "path": "patches/dpsir-patch-win32-x64-v2.3.20.zip",
+      "path": "patches/dpsir-patch-win32-x64-v2.3.21.zip",
       "buildType": "bytecode",
       "nodeAbi": "137",
       "nodeVersion": "v24.15.0",
-      "size": 7810798,
-      "sha256": "bfc186bd9b6a71224084a5520c4662a689c9c8fce5df7f3ccfb081d90b2269d9"
+      "size": 7811360,
+      "sha256": "4986c341305b1c6343605231a34d38c5f70e7968c99eafb1752714a350b1cb7e"
     },
     "universal": {
-      "path": "patches/dpsir-patch-universal-v2.3.20.zip",
+      "path": "patches/dpsir-patch-universal-v2.3.21.zip",
       "buildType": "obfuscated",
-      "size": 7527584,
-      "sha256": "b3f2819dfa457b7c54a86cca508182c28582eaf69a2ef8905c948f36719dfe71"
+      "size": 7526646,
+      "sha256": "608113bd16a2aadc883f6352caf68db0b5216fd31040f86309fcbd1c159b3b5d"
     }
   },
   "installers": {
-    "windows": "DPSir-ZhiYunPan-Setup-v2.3.20.exe",
-    "macos": "DPSir-ZhiYunPan-macOS-v2.3.20.zip"
+    "windows": "DPSir-ZhiYunPan-Setup-v2.3.21.exe",
+    "macos": "DPSir-ZhiYunPan-macOS-v2.3.21.zip"
   }
 }
