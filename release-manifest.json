@@ -1,30 +1,29 @@
 {
   "product": "DPSir 智云盘",
-  "version": "2.3.26",
-  "releasedAt": "2026-12-27T10:35:04.212Z",
+  "version": "2.3.27",
+  "releasedAt": "2026-12-27T11:21:34.587Z",
   "releaseRepo": "6DPS/dpsir-releases",
   "changelog": [
-    "根治深色模式下全局蓝色主按钮（上传文件、确认、确定、保存、登录、一键复制、立即更新等）鼠标悬停闪动黑闪问题，统一为纯色无渐变丝滑平滑过渡",
-    "同步消除深色模式下空间切换标签、AI 双入口胶囊、搜索按钮及 AI 检索主按钮的悬停层级串色与闪跳隐患"
+    "优化新部署设备未配置 AI 密钥时的引导提示：默认优先推荐配置火山引擎（火山方舟）ARK_API_KEY，并补充其他主流厂商、产品使用手册与 .env.example 指引"
   ],
   "artifacts": {
     "win32-x64": {
-      "path": "patches/dpsir-patch-win32-x64-v2.3.26.zip",
+      "path": "patches/dpsir-patch-win32-x64-v2.3.27.zip",
       "buildType": "bytecode",
       "nodeAbi": "137",
       "nodeVersion": "v24.15.0",
-      "size": 7817253,
-      "sha256": "fdb5c2c67d8d7451305b623cd4c2b70a791290b9d9fa1d055a991f9e72446aef"
+      "size": 7817843,
+      "sha256": "8689c43e5d8b7b184f27a2015e496c7668d67cb759b8c9fffe041a641920621f"
     },
     "universal": {
-      "path": "patches/dpsir-patch-universal-v2.3.26.zip",
+      "path": "patches/dpsir-patch-universal-v2.3.27.zip",
       "buildType": "obfuscated",
-      "size": 7533129,
-      "sha256": "d37d48ac897f47b2fb9f272f6cfdba8aa4b8ef78405e0f5ab8fe44dc11f95598"
+      "size": 7534408,
+      "sha256": "34156091cd8beae9b7ef25d87bb5fbd9a5470cc0e3234319ab4ae0cdde776bd4"
     }
   },
   "installers": {
-    "windows": "DPSir-ZhiYunPan-Setup-v2.3.26.exe",
-    "macos": "DPSir-ZhiYunPan-macOS-v2.3.26.zip"
+    "windows": "DPSir-ZhiYunPan-Setup-v2.3.27.exe",
+    "macos": "DPSir-ZhiYunPan-macOS-v2.3.27.zip"
   }
 }
