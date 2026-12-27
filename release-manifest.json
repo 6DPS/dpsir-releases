@@ -1,31 +1,31 @@
 {
   "product": "DPSir 智云盘",
-  "version": "2.3.19",
-  "releasedAt": "2026-12-27T03:04:38.394Z",
+  "version": "2.3.20",
+  "releasedAt": "2026-12-27T03:33:57.610Z",
   "releaseRepo": "6DPS/dpsir-releases",
   "changelog": [
-    "全系统统一升级为纯原生 Apple iOS 极简风格（无液态玻璃，100% 保留原系统所有布局结构与核心稳定逻辑，深浅双色全面适配）",
-    "桌面客户端关闭确认弹窗升级为原生 Win11 圆角 iOS 风格卡片（支持一键开启「后台驻留」隐藏至托盘），同时全面替换网页内残留的浏览器原生确认/报错弹窗",
-    "顶部悬浮提示 Toast 与全套功能弹窗升级为精致图标徽章与苹果红/蓝清晰操作层级"
+    "精修纯原生 Apple iOS 浅色模式为绝对纯净中性白（彻底消除微偏紫观感），保持原系统 100% 布局不变",
+    "修复开启 AI 全库问答时按钮白字不可见、账号弹出菜单自定义圆形头像露出蓝色方角两处显示问题，并消除 AI 对话底部输入框内多余方框",
+    "恢复 AI 模式炫彩极光流光边框与蓝青渐变亮点、恢复全站经典 999px 胶囊按钮造型与完整鼠标悬停柔光互动特效"
   ],
   "artifacts": {
     "win32-x64": {
-      "path": "patches/dpsir-patch-win32-x64-v2.3.19.zip",
+      "path": "patches/dpsir-patch-win32-x64-v2.3.20.zip",
       "buildType": "bytecode",
       "nodeAbi": "137",
       "nodeVersion": "v24.15.0",
-      "size": 7808257,
-      "sha256": "ebd1266e2392bac945753d59513cfe536f14ecfa193bbad583f635b34f2dc4f3"
+      "size": 7810798,
+      "sha256": "bfc186bd9b6a71224084a5520c4662a689c9c8fce5df7f3ccfb081d90b2269d9"
     },
     "universal": {
-      "path": "patches/dpsir-patch-universal-v2.3.19.zip",
+      "path": "patches/dpsir-patch-universal-v2.3.20.zip",
       "buildType": "obfuscated",
-      "size": 7521595,
-      "sha256": "f70f903faa65c238b2b251ad4d5fc6f743a63b765bc8d92eb5aa911237d1dbc1"
+      "size": 7527584,
+      "sha256": "b3f2819dfa457b7c54a86cca508182c28582eaf69a2ef8905c948f36719dfe71"
     }
   },
   "installers": {
-    "windows": "DPSir-ZhiYunPan-Setup-v2.3.19.exe",
-    "macos": "DPSir-ZhiYunPan-macOS-v2.3.19.zip"
+    "windows": "DPSir-ZhiYunPan-Setup-v2.3.20.exe",
+    "macos": "DPSir-ZhiYunPan-macOS-v2.3.20.zip"
   }
 }
