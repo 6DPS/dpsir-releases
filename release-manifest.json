@@ -1,32 +1,30 @@
 {
   "product": "DPSir 智云盘",
-  "version": "2.3.25",
-  "releasedAt": "2026-12-27T06:01:14.484Z",
+  "version": "2.3.26",
+  "releasedAt": "2026-12-27T10:35:04.212Z",
   "releaseRepo": "6DPS/dpsir-releases",
   "changelog": [
-    "新建文件夹按钮调整为纯白色胶囊配色，与多选、刷新按钮视觉完全统一",
-    "普通 AI 对话输入框聚焦外框恢复青绿色莹光边框，与青绿消息气泡及发送按钮色系呼应（智能体保留原版蓝光）",
-    "加粗个人空间（超级管理员/普通用户）及学院空间各级身份标识字体，提升辨识度",
-    "全站所有取消与关闭按钮交互视觉统一为纯正 Apple Red 红系配色，消除原有蓝色反差"
+    "根治深色模式下全局蓝色主按钮（上传文件、确认、确定、保存、登录、一键复制、立即更新等）鼠标悬停闪动黑闪问题，统一为纯色无渐变丝滑平滑过渡",
+    "同步消除深色模式下空间切换标签、AI 双入口胶囊、搜索按钮及 AI 检索主按钮的悬停层级串色与闪跳隐患"
   ],
   "artifacts": {
     "win32-x64": {
-      "path": "patches/dpsir-patch-win32-x64-v2.3.25.zip",
+      "path": "patches/dpsir-patch-win32-x64-v2.3.26.zip",
       "buildType": "bytecode",
       "nodeAbi": "137",
       "nodeVersion": "v24.15.0",
-      "size": 7816172,
-      "sha256": "6e30332e6c77007ecc3b98e99a36f38dcf5261754de9fb37d74f5658e4b46ea7"
+      "size": 7817253,
+      "sha256": "fdb5c2c67d8d7451305b623cd4c2b70a791290b9d9fa1d055a991f9e72446aef"
     },
     "universal": {
-      "path": "patches/dpsir-patch-universal-v2.3.25.zip",
+      "path": "patches/dpsir-patch-universal-v2.3.26.zip",
       "buildType": "obfuscated",
-      "size": 7530151,
-      "sha256": "4f08dd67fc4d9bfe64e39dad3cc9568a1261f9f8ad88c3bf25b0a9f15a6c8a86"
+      "size": 7533129,
+      "sha256": "d37d48ac897f47b2fb9f272f6cfdba8aa4b8ef78405e0f5ab8fe44dc11f95598"
     }
   },
   "installers": {
-    "windows": "DPSir-ZhiYunPan-Setup-v2.3.25.exe",
-    "macos": "DPSir-ZhiYunPan-macOS-v2.3.25.zip"
+    "windows": "DPSir-ZhiYunPan-Setup-v2.3.26.exe",
+    "macos": "DPSir-ZhiYunPan-macOS-v2.3.26.zip"
   }
 }
