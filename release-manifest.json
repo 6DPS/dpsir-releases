@@ -1,30 +1,30 @@
 {
   "product": "DPSir 智云盘",
-  "version": "2.3.31",
-  "releasedAt": "2026-12-28T03:39:06.701Z",
+  "version": "2.3.32",
+  "releasedAt": "2026-12-28T04:04:20.633Z",
   "releaseRepo": "6DPS/dpsir-releases",
   "changelog": [
-    "彻底修复 Windows 10 及 125%/150%/200% 高 DPI 缩放电脑上启动小窗与退出确认弹窗被错误裁剪为 300×300 左上角区域的问题（全原生窗口改用无句柄安全 DPI 检测并随尺寸同步刷新圆角 Region）",
-    "统一启动小窗、退出确认弹窗与托盘菜单的像素级 DPI 字体锁比缩放与屏幕自适应边界约束，确保任意分辨率和系统版本下均居中完整显示"
+    "全盘跨电脑兼容性与异常兜底加固：支持老版/精简版 Win10 缺失 WebView2 时一键切换默认浏览器正常使用或跳转官方下载，服务启动异常精准区分杀软误删与端口占用并支持一键重试",
+    "安装包增加 Windows 10/11 系统版本前置检测、UTF-8 BOM .env 兼容读取与多轮免重启 OTA 无锁热替换加固，保障各类新旧电脑稳定部署与升级"
   ],
   "artifacts": {
     "win32-x64": {
-      "path": "patches/dpsir-patch-win32-x64-v2.3.31.zip",
+      "path": "patches/dpsir-patch-win32-x64-v2.3.32.zip",
       "buildType": "bytecode",
       "nodeAbi": "137",
       "nodeVersion": "v24.15.0",
-      "size": 7840486,
-      "sha256": "c1fe62ccd30dfd2757696d9331b75233da99c5bf9ac39ca8ca7ab72d24fe2efc"
+      "size": 7842547,
+      "sha256": "bda7969410e01a9b9752cadaf747fef427e2b3b10366e5e82ac5eeb9ddcb945c"
     },
     "universal": {
-      "path": "patches/dpsir-patch-universal-v2.3.31.zip",
+      "path": "patches/dpsir-patch-universal-v2.3.32.zip",
       "buildType": "obfuscated",
-      "size": 7541375,
-      "sha256": "c4ebb1d481b7267b1b953b3e0e7b783cc8808ea607f32c23063422230afeee7b"
+      "size": 7539141,
+      "sha256": "a9dbb3e1d5692850fed43444d76d52271d7b05fa0f66155184c323baf25fa032"
     }
   },
   "installers": {
-    "windows": "DPSir-ZhiYunPan-Setup-v2.3.31.exe",
-    "macos": "DPSir-ZhiYunPan-macOS-v2.3.31.zip"
+    "windows": "DPSir-ZhiYunPan-Setup-v2.3.32.exe",
+    "macos": "DPSir-ZhiYunPan-macOS-v2.3.32.zip"
   }
 }
