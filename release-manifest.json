@@ -1,30 +1,30 @@
 {
   "product": "DPSir 智云盘",
-  "version": "2.3.32",
-  "releasedAt": "2026-12-28T04:04:20.633Z",
+  "version": "2.3.34",
+  "releasedAt": "2026-12-28T09:58:01.555Z",
   "releaseRepo": "6DPS/dpsir-releases",
   "changelog": [
-    "全盘跨电脑兼容性与异常兜底加固：支持老版/精简版 Win10 缺失 WebView2 时一键切换默认浏览器正常使用或跳转官方下载，服务启动异常精准区分杀软误删与端口占用并支持一键重试",
-    "安装包增加 Windows 10/11 系统版本前置检测、UTF-8 BOM .env 兼容读取与多轮免重启 OTA 无锁热替换加固，保障各类新旧电脑稳定部署与升级"
+    "修复登录后登录页背景层未被 .hidden 彻底隐藏导致堆叠在网盘主界面上方的问题，经未登录→登录进盘→退出全状态实机校验通过",
+    "完整保留桌面端全尺寸显示器双向自适应缩放与新版浅/深色 1:1 晶体 AI 高清登录页（全分辨率安全区零遮挡 + 纯 GPU 轻柔环境光脉动）"
   ],
   "artifacts": {
     "win32-x64": {
-      "path": "patches/dpsir-patch-win32-x64-v2.3.32.zip",
+      "path": "patches/dpsir-patch-win32-x64-v2.3.34.zip",
       "buildType": "bytecode",
       "nodeAbi": "137",
       "nodeVersion": "v24.15.0",
-      "size": 7842547,
-      "sha256": "bda7969410e01a9b9752cadaf747fef427e2b3b10366e5e82ac5eeb9ddcb945c"
+      "size": 8773299,
+      "sha256": "9ed2087f214557691397b4b237fbde86b4d4ce448985c85e897a1d2fb8066dce"
     },
     "universal": {
-      "path": "patches/dpsir-patch-universal-v2.3.32.zip",
+      "path": "patches/dpsir-patch-universal-v2.3.34.zip",
       "buildType": "obfuscated",
-      "size": 7539141,
-      "sha256": "a9dbb3e1d5692850fed43444d76d52271d7b05fa0f66155184c323baf25fa032"
+      "size": 8466596,
+      "sha256": "b6db7c385d5b9b7fc0da8a592cc8617d71c7c056b0760b58d48242e355237a79"
     }
   },
   "installers": {
-    "windows": "DPSir-ZhiYunPan-Setup-v2.3.32.exe",
-    "macos": "DPSir-ZhiYunPan-macOS-v2.3.32.zip"
+    "windows": "DPSir-ZhiYunPan-Setup-v2.3.34.exe",
+    "macos": "DPSir-ZhiYunPan-macOS-v2.3.34.zip"
   }
 }
