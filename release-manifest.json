@@ -1,30 +1,30 @@
 {
   "product": "DPSir 智云盘",
-  "version": "2.3.30",
-  "releasedAt": "2026-12-28T03:24:37.882Z",
+  "version": "2.3.31",
+  "releasedAt": "2026-12-28T03:39:06.701Z",
   "releaseRepo": "6DPS/dpsir-releases",
   "changelog": [
-    "桌面端启动动画升级为主流大厂独立 STA UI 线程 + 静态位图预缓存架构：彻底与 WebView2 初始化解耦，启动小窗全程稳定 60fps 零卡顿掉帧",
-    "主窗口改用 Windows 原生 DWMWA_CLOAK 隐身就位并消除桌面首屏半空闪烁：就绪后全屏主界面瞬间无闪烁铺开，前景启动小窗 165ms 丝滑淡出（带点击穿透）"
+    "彻底修复 Windows 10 及 125%/150%/200% 高 DPI 缩放电脑上启动小窗与退出确认弹窗被错误裁剪为 300×300 左上角区域的问题（全原生窗口改用无句柄安全 DPI 检测并随尺寸同步刷新圆角 Region）",
+    "统一启动小窗、退出确认弹窗与托盘菜单的像素级 DPI 字体锁比缩放与屏幕自适应边界约束，确保任意分辨率和系统版本下均居中完整显示"
   ],
   "artifacts": {
     "win32-x64": {
-      "path": "patches/dpsir-patch-win32-x64-v2.3.30.zip",
+      "path": "patches/dpsir-patch-win32-x64-v2.3.31.zip",
       "buildType": "bytecode",
       "nodeAbi": "137",
       "nodeVersion": "v24.15.0",
-      "size": 7839057,
-      "sha256": "3a3990da9a8ca245f798b51d154fd6d3e8a849f9a4392ddf998b3886fc393754"
+      "size": 7840486,
+      "sha256": "c1fe62ccd30dfd2757696d9331b75233da99c5bf9ac39ca8ca7ab72d24fe2efc"
     },
     "universal": {
-      "path": "patches/dpsir-patch-universal-v2.3.30.zip",
+      "path": "patches/dpsir-patch-universal-v2.3.31.zip",
       "buildType": "obfuscated",
-      "size": 7540977,
-      "sha256": "6065786fe3c9c400d10ae03c468602d59b112c79f26e9606bb1fcf412a76fc6b"
+      "size": 7541375,
+      "sha256": "c4ebb1d481b7267b1b953b3e0e7b783cc8808ea607f32c23063422230afeee7b"
     }
   },
   "installers": {
-    "windows": "DPSir-ZhiYunPan-Setup-v2.3.30.exe",
-    "macos": "DPSir-ZhiYunPan-macOS-v2.3.30.zip"
+    "windows": "DPSir-ZhiYunPan-Setup-v2.3.31.exe",
+    "macos": "DPSir-ZhiYunPan-macOS-v2.3.31.zip"
   }
 }
