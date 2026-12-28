@@ -1,29 +1,30 @@
 {
   "product": "DPSir 智云盘",
-  "version": "2.3.27",
-  "releasedAt": "2026-12-27T11:21:34.587Z",
+  "version": "2.3.28",
+  "releasedAt": "2026-12-28T02:31:02.032Z",
   "releaseRepo": "6DPS/dpsir-releases",
   "changelog": [
-    "优化新部署设备未配置 AI 密钥时的引导提示：默认优先推荐配置火山引擎（火山方舟）ARK_API_KEY，并补充其他主流厂商、产品使用手册与 .env.example 指引"
+    "在线更新弹窗升级为纯生 Apple iOS 简洁实时进度条：直观呈现准备、下载（含实时体积）、验证、安装、重启与完成百分比",
+    "新增轻量化「轻光呼吸 + 工作区逐层轻落」启动过渡动画：贴合真实加载时长零额外拖慢，同会话手动刷新自动跳过并内置超时兜底保障"
   ],
   "artifacts": {
     "win32-x64": {
-      "path": "patches/dpsir-patch-win32-x64-v2.3.27.zip",
+      "path": "patches/dpsir-patch-win32-x64-v2.3.28.zip",
       "buildType": "bytecode",
       "nodeAbi": "137",
       "nodeVersion": "v24.15.0",
-      "size": 7817843,
-      "sha256": "8689c43e5d8b7b184f27a2015e496c7668d67cb759b8c9fffe041a641920621f"
+      "size": 7825774,
+      "sha256": "42fbc0736dcb0b6f4cab51fb5f6c4fc2eee8471a4f7a39eb0440fe68cd54ac96"
     },
     "universal": {
-      "path": "patches/dpsir-patch-universal-v2.3.27.zip",
+      "path": "patches/dpsir-patch-universal-v2.3.28.zip",
       "buildType": "obfuscated",
-      "size": 7534408,
-      "sha256": "34156091cd8beae9b7ef25d87bb5fbd9a5470cc0e3234319ab4ae0cdde776bd4"
+      "size": 7540974,
+      "sha256": "563fe69cc62a8772ef56d5371bf492f6e132ea52364a3e1382278dd2b6eb534c"
     }
   },
   "installers": {
-    "windows": "DPSir-ZhiYunPan-Setup-v2.3.27.exe",
-    "macos": "DPSir-ZhiYunPan-macOS-v2.3.27.zip"
+    "windows": "DPSir-ZhiYunPan-Setup-v2.3.28.exe",
+    "macos": "DPSir-ZhiYunPan-macOS-v2.3.28.zip"
   }
 }
