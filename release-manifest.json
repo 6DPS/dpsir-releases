@@ -1,30 +1,30 @@
 {
   "product": "DPSir 智云盘",
-  "version": "2.3.28",
-  "releasedAt": "2026-12-28T02:31:02.032Z",
+  "version": "2.3.29",
+  "releasedAt": "2026-12-28T03:00:00.750Z",
   "releaseRepo": "6DPS/dpsir-releases",
   "changelog": [
-    "在线更新弹窗升级为纯生 Apple iOS 简洁实时进度条：直观呈现准备、下载（含实时体积）、验证、安装、重启与完成百分比",
-    "新增轻量化「轻光呼吸 + 工作区逐层轻落」启动过渡动画：贴合真实加载时长零额外拖慢，同会话手动刷新自动跳过并内置超时兜底保障"
+    "全局修复桌面端关闭确认弹窗、托盘菜单与启动窗口的按钮防误触机制：严格遵循「按下仅展示按压态、同按钮内松开才执行」标准点击交互，拖出按钮外松开可安全取消",
+    "升级百度网盘式桌面居中精致小窗启动画面（纯生 Apple iOS 浅/深色自适应 + 方案 2 轻光呼吸）：完全按真实服务启动与页面加载耗时等待（零虚假延迟），就绪后自动平滑展开为全屏主界面"
   ],
   "artifacts": {
     "win32-x64": {
-      "path": "patches/dpsir-patch-win32-x64-v2.3.28.zip",
+      "path": "patches/dpsir-patch-win32-x64-v2.3.29.zip",
       "buildType": "bytecode",
       "nodeAbi": "137",
       "nodeVersion": "v24.15.0",
-      "size": 7825774,
-      "sha256": "42fbc0736dcb0b6f4cab51fb5f6c4fc2eee8471a4f7a39eb0440fe68cd54ac96"
+      "size": 7835660,
+      "sha256": "18465265885801f61a0c229fd922321e4f7557ea0415ecac327ce71349e58488"
     },
     "universal": {
-      "path": "patches/dpsir-patch-universal-v2.3.28.zip",
+      "path": "patches/dpsir-patch-universal-v2.3.29.zip",
       "buildType": "obfuscated",
-      "size": 7540974,
-      "sha256": "563fe69cc62a8772ef56d5371bf492f6e132ea52364a3e1382278dd2b6eb534c"
+      "size": 7542975,
+      "sha256": "5179e7907476231c75ea8d795fe0d09a412c998c9f53c443516037f8c96e9190"
     }
   },
   "installers": {
-    "windows": "DPSir-ZhiYunPan-Setup-v2.3.28.exe",
-    "macos": "DPSir-ZhiYunPan-macOS-v2.3.28.zip"
+    "windows": "DPSir-ZhiYunPan-Setup-v2.3.29.exe",
+    "macos": "DPSir-ZhiYunPan-macOS-v2.3.29.zip"
   }
 }
