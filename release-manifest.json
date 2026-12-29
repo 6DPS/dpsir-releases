@@ -1,30 +1,33 @@
 {
   "product": "DPSir 智云盘",
-  "version": "2.3.34",
-  "releasedAt": "2026-12-28T09:58:01.555Z",
+  "version": "2.3.35",
+  "releasedAt": "2026-12-29T03:10:08.098Z",
   "releaseRepo": "6DPS/dpsir-releases",
   "changelog": [
-    "修复登录后登录页背景层未被 .hidden 彻底隐藏导致堆叠在网盘主界面上方的问题，经未登录→登录进盘→退出全状态实机校验通过",
-    "完整保留桌面端全尺寸显示器双向自适应缩放与新版浅/深色 1:1 晶体 AI 高清登录页（全分辨率安全区零遮挡 + 纯 GPU 轻柔环境光脉动）"
+    "全系统安全体检与深度加固：封堵学院空间递归打包下载与跨空间复制的 ACL 越权盲区，完善部门级删除权限校验与 Windows 路径大小写不敏感防护",
+    "加固个人加密文件夹防绕过保护（拦截含未解锁加密子目录的父目录删除/移动/复制/重命名），改密后旧解锁会话即时失效，补齐规范化密码防爆破限流",
+    "全面加固网盘智能体（Drive Agent）权限校验、跨空间撤销/审批隔离与事务日志防丢失，修复 AI 图表 ECharts/Mermaid 安全渲染与流式 SSE 断流防卡死",
+    "修复原生客户端高分屏/小屏自适应缩放启动竞态 Bug，新增外部链接自动交由系统默认浏览器打开与同源守卫，优化慢冷启动与端口识别稳定性",
+    "修复单请求上传异常崩溃、文件写队列内存泄漏、PDF 解析日志干扰与 Office 预览宏/外链安全，完成生产依赖高危安全补丁升级与 macOS 打包瘦身修复"
   ],
   "artifacts": {
     "win32-x64": {
-      "path": "patches/dpsir-patch-win32-x64-v2.3.34.zip",
+      "path": "patches/dpsir-patch-win32-x64-v2.3.35.zip",
       "buildType": "bytecode",
       "nodeAbi": "137",
       "nodeVersion": "v24.15.0",
-      "size": 8773299,
-      "sha256": "9ed2087f214557691397b4b237fbde86b4d4ce448985c85e897a1d2fb8066dce"
+      "size": 8806244,
+      "sha256": "b4fa287e3d1cdf7ed974a098dd1eb59eadf99c245b47d6ae66f0d60d7082715d"
     },
     "universal": {
-      "path": "patches/dpsir-patch-universal-v2.3.34.zip",
+      "path": "patches/dpsir-patch-universal-v2.3.35.zip",
       "buildType": "obfuscated",
-      "size": 8466596,
-      "sha256": "b6db7c385d5b9b7fc0da8a592cc8617d71c7c056b0760b58d48242e355237a79"
+      "size": 8467887,
+      "sha256": "2161ab67f2f3b7a28efa80f64cbaa05a74e8e441d4cd19d4e5d3804fbbc4b835"
     }
   },
   "installers": {
-    "windows": "DPSir-ZhiYunPan-Setup-v2.3.34.exe",
-    "macos": "DPSir-ZhiYunPan-macOS-v2.3.34.zip"
+    "windows": "DPSir-ZhiYunPan-Setup-v2.3.35.exe",
+    "macos": "DPSir-ZhiYunPan-macOS-v2.3.35.zip"
   }
 }
